@@ -42,8 +42,8 @@ a { color: #58A6FF !important; }</style>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="135" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="165" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="180" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                 </g>
                             </svg>
@@ -70,7 +70,7 @@ a { color: #58A6FF !important; }</style>
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            323 Commits
+                            325 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -220,14 +220,14 @@ a { color: #58A6FF !important; }</style>
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="300.8066242645507" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="300.8066242645507" y="0" width="104.88324110490424" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="405.68986536945494" y="0" width="26.013840278073907" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="431.7037056475288" y="0" width="10.74383020784472" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="442.44753585537353" y="0" width="7.177307104814576" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.6248429601881" y="0" width="3.9422377776830166" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="453.56708073787115" y="0" width="3.435752265801567" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="457.0028330036727" y="0" width="2.997166996327264" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="329.6729894536912" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="329.6729894536912" y="0" width="85.61628430049483" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="415.289273754186" y="0" width="21.612435647523366" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="436.90170940170935" y="0" width="8.770198287742147" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="445.67190768945153" y="0" width="5.858842262351034" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="451.5307499518026" y="0" width="3.2180522531399722" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="454.74880220494254" y="0" width="2.8046076730287255" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="457.55340987797126" y="0" width="2.4465901220287187" height="8" fill="#555555"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -239,8 +239,8 @@ a { color: #58A6FF !important; }</style>
                                 TypeScript
                             </div>
                             <small>
-                                <div>598 kB</div>
-                                <div>65.39%</div>
+                                <div>802 kB</div>
+                                <div>71.67%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -251,8 +251,8 @@ a { color: #58A6FF !important; }</style>
                                 CSS
                             </div>
                             <small>
-                                <div>51.7 kB</div>
-                                <div>5.66%</div>
+                                <div>52.6 kB</div>
+                                <div>4.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -264,7 +264,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>14.2 kB</div>
-                                <div>1.56%</div>
+                                <div>1.27%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -276,7 +276,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>6.83 kB</div>
-                                <div>0.75%</div>
+                                <div>0.61%</div>
                             </small>
                         </div>
                     </section>
@@ -290,7 +290,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>208 kB</div>
-                                <div>22.8%</div>
+                                <div>18.61%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -302,7 +302,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>21.3 kB</div>
-                                <div>2.34%</div>
+                                <div>1.91%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -314,7 +314,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>7.84 kB</div>
-                                <div>0.86%</div>
+                                <div>0.7%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -326,7 +326,7 @@ a { color: #58A6FF !important; }</style>
                             </div>
                             <small>
                                 <div>5.96 kB</div>
-                                <div>0.65%</div>
+                                <div>0.53%</div>
                             </small>
                         </div>
                     </section>
@@ -334,7 +334,7 @@ a { color: #58A6FF !important; }</style>
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Nov 2026, 12:42:39 (timezone Asia/Yekaterinburg) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 1 Dec 2026, 20:36:00 (timezone Asia/Yekaterinburg) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
